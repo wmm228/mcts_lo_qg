@@ -1,0 +1,24 @@
+# Learning Path Agent Configuration
+
+# Paths
+log_dir: ./logs/path_agent/
+data_dir: data/train_questions_q2_new.json
+need_id: 0
+
+# Model Settings
+base_model_setting:
+  model_name: gpt-4o-mini
+  api_key: "YOUR_API_KEY_HERE"
+  base_url: "https://api.agicto.cn/v1"
+
+# Evaluation Model Settings (Optional - defaults to base model if not set)
+eval_model_setting:
+  model_name: gpt-4o-mini
+  api_key: "YOUR_API_KEY_HERE"
+  base_url: "https://api.agicto.cn/v1"
+
+# MCTS Search Settings
+search_setting:
+  iteration_num: 10   # MCTS 迭代次数 (Simulations) - 决定了搜索的广度和精细度
+  expand_times: 3     # 扩展宽度 - 每次扩展生成多少个候选节点
+  c_puct: 1.414       # UCT 探索常数 - 值越大越倾向于探索访问少的节点

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.vscode/
+logs/
+
+# Local-only secrets
+.env
+*.local.yaml
